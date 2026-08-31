@@ -12,7 +12,7 @@ RED = (255, 0, 0)
 GREEN = (0, 255, 0)
 BROWN = (150, 100, 0)
 
-GROUND_HEIGTH = 50
+GROUND_HEIGHT = 50
 
 clock = pygame.time.Clock()
 
@@ -21,7 +21,7 @@ class Player():
         self.width = 50 
         self.heigth = 80
         self.x = 20
-        self.y = HEIGHT - GROUND_HEIGTH - self.heigth
+        self.y = HEIGHT - GROUND_HEIGHT - self.heigth
 
         self.velocity_y = 0
         self.gravity = 0.8
@@ -38,8 +38,8 @@ class Player():
         self.y += self.velocity_y
 
         #verefica se o jogador esta no chão 
-        if self.y >= HEIGHT - GROUND_HEIGTH - self.heigth:
-            self.y = HEIGHT - GROUND_HEIGTH - self.heigth
+        if self.y >= HEIGHT - GROUND_HEIGHT - self.heigth:
+            self.y = HEIGHT - GROUND_HEIGHT - self.heigth
             self.velocity_y = 0
             self.on_ground = True
 
@@ -51,7 +51,7 @@ class Enemy():
         self.width = 50 
         self.height = 80
         self.x = WIDTH - 100
-        self.y = HEIGHT - GROUND_HEIGTH - self.height
+        self.y = HEIGHT - GROUND_HEIGHT - self.height
         
 player = Player()
 enemy = Enemy()
@@ -79,7 +79,7 @@ while True:
 
 
     #chão
-    pygame.draw.rect(screen, BROWN, (0, HEIGHT - GROUND_HEIGTH, WIDTH, GROUND_HEIGTH))
+    pygame.draw.rect(screen, BROWN, (0, HEIGHT - GROUND_HEIGHT, WIDTH, GROUND_HEIGHT))
 
 
     #player
