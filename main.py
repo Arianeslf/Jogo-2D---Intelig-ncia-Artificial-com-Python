@@ -19,9 +19,9 @@ clock = pygame.time.Clock()
 class Player():
     def __init__(self):
         self.width = 50 
-        self.heigth = 80
+        self.height = 80
         self.x = 20
-        self.y = HEIGHT - GROUND_HEIGHT - self.heigth
+        self.y = HEIGHT - GROUND_HEIGHT - self.height
 
         self.velocity_y = 0
         self.gravity = 0.8
@@ -38,8 +38,8 @@ class Player():
         self.y += self.velocity_y
 
         #verefica se o jogador esta no chão 
-        if self.y >= HEIGHT - GROUND_HEIGHT - self.heigth:
-            self.y = HEIGHT - GROUND_HEIGHT - self.heigth
+        if self.y >= HEIGHT - GROUND_HEIGHT - self.height:
+            self.y = HEIGHT - GROUND_HEIGHT - self.height
             self.velocity_y = 0
             self.on_ground = True
 
@@ -83,7 +83,7 @@ while True:
 
 
     #player
-    pygame.draw.rect(screen, BLUE, (player.x, player.y, player.width, player.heigth))
+    pygame.draw.rect(screen, BLUE, (player.x, player.y, player.width, player.height))
 
     #enemy 
 
